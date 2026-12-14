@@ -44,7 +44,7 @@ class _CrisisScreenState extends State<CrisisScreen> {
       context: context,
       builder: (ctx) => AlertDialog(
         title: const Text('Activate crisis mode?'),
-        content: Text('This will activate \"$label\". Continue?'),
+        content: Text('This will activate "$label". Continue?'),
         actions: [
           TextButton(
             onPressed: () => Navigator.pop(ctx, false),
